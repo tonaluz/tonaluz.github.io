@@ -34,4 +34,4 @@ Si tonaluz algún día cambia la forma en que trata tu información, este aviso 
 
 ## Contacto
 
-Si tienes alguna duda sobre este aviso, escríbenos desde Contacto, en la Configuración de tonaluz. tonaluz se hace en México.
+Si tienes alguna duda sobre este aviso, escríbenos a tonaluz.app@gmail.com o desde Contacto, en la Configuración de tonaluz. tonaluz se hace en México.

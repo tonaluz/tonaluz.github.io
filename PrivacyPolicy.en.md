@@ -34,4 +34,4 @@ If tonaluz ever changes how it treats your information, this policy will change 
 
 ## Contact
 
-If you have a question about this policy, write to us from Contact, in tonaluz's Settings. tonaluz is made in Mexico.
+If you have a question about this policy, write to us at tonaluz.app@gmail.com, or from Contact in tonaluz's Settings. tonaluz is made in Mexico.
