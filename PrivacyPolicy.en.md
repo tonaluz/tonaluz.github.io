@@ -30,7 +30,7 @@ If you chose to share analytics with app developers in your iPhone's settings, A
 
 ## Changes
 
-If tonaluz ever changes how it treats your information, this policy will change with it, and so will the date at the top. The latest version is always here, in tonaluz's Settings.
+If tonaluz ever changes how it treats your information, this policy will change with it, and so will the date at the top. The latest version is always here, in tonaluz's Settings, and at tonaluz.github.io.
 
 ## Contact
 

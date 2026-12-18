@@ -30,7 +30,7 @@ Si en los ajustes de tu iPhone elegiste compartir analíticas con los desarrolla
 
 ## Cambios
 
-Si tonaluz algún día cambia la forma en que trata tu información, este aviso cambiará con ella, y también la fecha de arriba. La versión más reciente siempre está aquí, en la Configuración de tonaluz.
+Si tonaluz algún día cambia la forma en que trata tu información, este aviso cambiará con ella, y también la fecha de arriba. La versión más reciente siempre está aquí, en la Configuración de tonaluz, y en tonaluz.github.io.
 
 ## Contacto
 
