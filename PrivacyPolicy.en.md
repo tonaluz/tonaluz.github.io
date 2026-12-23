@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: December 17, 2026_
+_Last updated: December 23, 2026_
 
 tonaluz collects nothing. Your photos, your filters and everything you do in the app stay on your iPhone. This policy explains what that means, in plain words.
 
@@ -8,7 +8,7 @@ tonaluz collects nothing. Your photos, your filters and everything you do in the
 
 When you choose a photo, tonaluz reads it on your iPhone to make a filter or to edit it. It never sends the photo anywhere. tonaluz has no servers, so there is nowhere to send it.
 
-tonaluz only sees the photos you choose, one at a time. It asks for permission only to add the photos you save to your library. Your originals stay as they are.
+tonaluz only sees the photos you choose, one at a time. It asks for permission only to use the camera, when you take photos for a print, and to add the photos you save to your library. Your originals stay as they are. The photos you take with tonaluz stay in the app only while you make your print, and are never sent anywhere.
 
 A filter keeps a few numbers about the reference photo's light, colors and grain, and a small thumbnail of it. That is all a filter is, and it lives only on your iPhone.
 
