@@ -1,6 +1,6 @@
 # Aviso de privacidad
 
-_Última actualización: 23 de diciembre de 2026_
+_Última actualización: 25 de diciembre de 2026_
 
 tonaluz no recopila nada. Tus fotos, tus filtros y todo lo que haces en la app se quedan en tu iPhone. Este aviso te explica qué significa eso, con palabras sencillas.
 
@@ -8,7 +8,7 @@ tonaluz no recopila nada. Tus fotos, tus filtros y todo lo que haces en la app s
 
 Cuando eliges una foto, tonaluz la lee en tu iPhone para crear un filtro o para editarla. Nunca la manda a ningún lado. tonaluz no tiene servidores, así que no hay a dónde mandarla.
 
-tonaluz solo ve las fotos que tú eliges, una a la vez. Pide permiso únicamente para usar la cámara, cuando tomas fotos para una impresión, y para agregar a tu biblioteca las fotos que guardas. Tus originales se quedan tal como están. Las fotos que tomas con tonaluz se quedan en la app solo mientras haces tu impresión, y nunca se envían a ningún lado.
+tonaluz solo ve las fotos que tú eliges. Pide permiso únicamente para usar la cámara, cuando tomas fotos para una impresión, y para agregar a tu biblioteca las fotos que guardas. Tus originales se quedan tal como están. Las fotos que tomas con tonaluz se quedan en la app solo mientras haces tu impresión, y nunca se envían a ningún lado.
 
 Un filtro guarda unos cuantos números sobre la luz, los colores y el grano de la foto de referencia, y una miniatura pequeña de ella. Eso es todo lo que es un filtro, y vive solo en tu iPhone.
 
